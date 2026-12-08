@@ -855,6 +855,7 @@ window.ENGINE=ENGINE;
 function syncEngineeringGeometry(){syncF();}
 function solve(){return solveLoadTransfer();}
 function currentTransfer(){return solveLoadTransfer();}
+window.currentTransfer=currentTransfer;
 
 function calc(){
   var eb=$("calcerr");
